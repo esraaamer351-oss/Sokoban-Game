@@ -27,14 +27,16 @@ Push every crate onto its target spot using as few moves as you can.
 - NetBeans GUI Builder forms (`.form` files) + `AbsoluteLayout` library (included in `lib/`)
   ## Screenshots
 
+
 ### Main Screen
-![Main](screenshots/Mainpage.png)
+![Main Screen](screenshots/Mainpage.png)
 
 ### Design Screen
-![Design](screenshots/Design.png)
+![Design Screen](screenshots/Design.png)
 
-### First level Screen
-![first level](screenshots/Firstlevel.png)
+### First Level Screen
+![First Level Screen](screenshots/Firstlevel.png)
+
 
 ## Run it
 You need a **JDK 8 or newer**.
