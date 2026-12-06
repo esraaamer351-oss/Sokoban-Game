@@ -28,13 +28,13 @@ Push every crate onto its target spot using as few moves as you can.
   ## Screenshots
 
 ### Main Screen
-![Main](screenshots/Main page.png)
+![Main](screenshots/Mainpage.png)
 
 ### Design Screen
 ![Design](screenshots/Design.png)
 
 ### First level Screen
-![first level](screenshots/First level.png)
+![first level](screenshots/Firstlevel.png)
 
 ## Run it
 You need a **JDK 8 or newer**.
