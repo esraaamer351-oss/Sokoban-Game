@@ -1,0 +1,19 @@
+# Build output
+out/
+*.class
+*.jar
+!lib/*.jar
+
+# IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/private/
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
