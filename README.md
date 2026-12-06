@@ -25,6 +25,16 @@ Push every crate onto its target spot using as few moves as you can.
 - OOP design with separate classes for the board, levels, player records and sounds
 - File I/O for saving player records and progress
 - NetBeans GUI Builder forms (`.form` files) + `AbsoluteLayout` library (included in `lib/`)
+  ## Screenshots
+
+### Main Screen
+![Login](screenshots/Main.png)
+
+### Home Screen
+![Home](screenshots/home.png)
+
+### Profile Screen
+![Profile](screenshots/profile.png)
 
 ## Run it
 You need a **JDK 8 or newer**.
