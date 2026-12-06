@@ -29,6 +29,10 @@ Push every crate onto its target spot using as few moves as you can.
 ## Run it
 You need a **JDK 8 or newer**.
 
+You have to add this in terminal to run 
+.\build.bat
+.\run.bat
+
 Windows:
 ```
 build.bat
