@@ -32,7 +32,8 @@ Push every crate onto its target spot using as few moves as you can.
 ![Main Screen](Screenshots/Mainpage.png)
 
 ### Design Screen
-![Design Screen](Screenshots/Design.png)
+![Design Screen](Screenshots/Design .png)
+
 
 ### First Level Screen
 ![First Level Screen](Screenshots/Firstlevel.png)
